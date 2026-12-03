@@ -15,8 +15,6 @@ Python experiments for minimum-cost flow with a budgeted uncertainty set on arc 
 | `visualization.py` | Figures for experiments 1 and 3 |
 | `run.ipynb` | End-to-end analysis, including the experiment 2 figure |
 | `small_example.py`, `test.py` | Small demonstration and instance diagnostics |
-| `results/`, `figures/` | Saved experiment outputs |
-| `results_1130/`, `upload/`, `*.zip` | Historical and packaged outputs |
 
 ## Reproduce every figure
 
